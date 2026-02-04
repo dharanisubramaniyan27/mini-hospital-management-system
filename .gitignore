@@ -17,9 +17,8 @@ frontend/dist/
 frontend/.env
 frontend/.env.local
 
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*.DS_Store
+# Documentation
+INTERVIEW_PREP.md
+mysql-init.txt
+reset_mysql_password.bat
+database_init.sql
